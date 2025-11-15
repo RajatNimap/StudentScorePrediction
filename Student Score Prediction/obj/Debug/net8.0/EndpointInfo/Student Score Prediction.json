@@ -1,0 +1,122 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Student Score Prediction",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/student/train": {
+      "post": {
+        "tags": [
+          "Student"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/student/predict": {
+      "post": {
+        "tags": [
+          "Student"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StudentPredictionInput"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StudentPredictionInput"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/StudentPredictionInput"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "StudentPredictionInput": {
+        "type": "object",
+        "properties": {
+          "student_Id": {
+            "type": "string",
+            "nullable": true
+          },
+          "age": {
+            "type": "number",
+            "format": "float"
+          },
+          "gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "study_Hours_Per_Day": {
+            "type": "number",
+            "format": "float"
+          },
+          "social_Media_Hours": {
+            "type": "number",
+            "format": "float"
+          },
+          "netflix_Hours": {
+            "type": "number",
+            "format": "float"
+          },
+          "part_Time_Job": {
+            "type": "string",
+            "nullable": true
+          },
+          "attendance_Percentage": {
+            "type": "number",
+            "format": "float"
+          },
+          "sleep_Hours": {
+            "type": "number",
+            "format": "float"
+          },
+          "diet_Quality": {
+            "type": "string",
+            "nullable": true
+          },
+          "exercise_Frequency": {
+            "type": "number",
+            "format": "float"
+          },
+          "parental_Education_Level": {
+            "type": "string",
+            "nullable": true
+          },
+          "internet_Quality": {
+            "type": "string",
+            "nullable": true
+          },
+          "mental_Health_Rating": {
+            "type": "number",
+            "format": "float"
+          },
+          "extracurricular_Participation": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

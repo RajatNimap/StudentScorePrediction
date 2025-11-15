@@ -1,0 +1,445 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\services\\ml\\trainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\services\\ml\\trainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\services\\ml\\predictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\services\\ml\\predictionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\services\\authentication\\iauthentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\services\\authentication\\iauthentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\predictedscoremodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\predictedscoremodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\studentpredictioninput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\studentpredictioninput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\data\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\studentdatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\studentdatamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\services\\authentication\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\services\\authentication\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\services\\userservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\services\\userservice\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\services\\userservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\services\\userservice\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\teachermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\teachermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\data\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\data\\entities\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\studentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\data\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\model\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Migrations\\20251115073423_inital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Student Score Prediction\\Migrations\\20251115073423_inital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Migrations\\20251115071357_inital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Student Score Prediction\\Migrations\\20251115071357_inital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\student score prediction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\student score prediction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|c:\\users\\nimap\\desktop\\aiproject\\student score prediction\\student score prediction\\student score prediction.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{59F575FC-C0E2-4CD7-9295-A5AFC97340EB}|Student Score Prediction\\Student Score Prediction.csproj|solutionrelative:student score prediction\\student score prediction.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PredictionService.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\ML\\PredictionService.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Services\\ML\\PredictionService.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\ML\\PredictionService.cs",
+              "RelativeToolTip": "Student Score Prediction\\Services\\ML\\PredictionService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:47:36.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PredictedScoreModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\PredictedScoreModel.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\PredictedScoreModel.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\PredictedScoreModel.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\PredictedScoreModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:16:46.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainingService.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\ML\\TrainingService.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Services\\ML\\TrainingService.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\ML\\TrainingService.cs",
+              "RelativeToolTip": "Student Score Prediction\\Services\\ML\\TrainingService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA6wBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:32:08.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAuthentication.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\Authentication\\IAuthentication.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Services\\Authentication\\IAuthentication.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\Authentication\\IAuthentication.cs",
+              "RelativeToolTip": "Student Score Prediction\\Services\\Authentication\\IAuthentication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:47:49.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Student Score Prediction\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:52:54.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Program.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Program.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Program.cs",
+              "RelativeToolTip": "Student Score Prediction\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T11:10:37.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentPredictionInput.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\StudentPredictionInput.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\StudentPredictionInput.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\StudentPredictionInput.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\StudentPredictionInput.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAywAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T10:19:33.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentDataModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\StudentDataModel.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\StudentDataModel.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\StudentDataModel.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\StudentDataModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:41:29.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\DataContext.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Data\\DataContext.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\DataContext.cs",
+              "RelativeToolTip": "Student Score Prediction\\Data\\DataContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:15:25.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Authentication.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\Authentication\\Authentication.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Services\\Authentication\\Authentication.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\Authentication\\Authentication.cs",
+              "RelativeToolTip": "Student Score Prediction\\Services\\Authentication\\Authentication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:48:04.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\UserModel.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\UserModel.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:46:21.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\UserService\\UserService.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Services\\UserService\\UserService.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\UserService\\UserService.cs",
+              "RelativeToolTip": "Student Score Prediction\\Services\\UserService\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:52:22.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\UserService\\IUserService.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Services\\UserService\\IUserService.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Services\\UserService\\IUserService.cs",
+              "RelativeToolTip": "Student Score Prediction\\Services\\UserService\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:50:08.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Data\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\Entities\\User.cs",
+              "RelativeToolTip": "Student Score Prediction\\Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:16:37.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TeacherModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\TeacherModel.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\TeacherModel.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\TeacherModel.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\TeacherModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:48:29.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\Entities\\Teacher.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Data\\Entities\\Teacher.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\Entities\\Teacher.cs",
+              "RelativeToolTip": "Student Score Prediction\\Data\\Entities\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T05:25:34.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\StudentModel.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\StudentModel.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\StudentModel.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\StudentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:47:23.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Data\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Data\\Entities\\Student.cs",
+              "RelativeToolTip": "Student Score Prediction\\Data\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T04:36:19.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\LoginModel.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Model\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Model\\LoginModel.cs",
+              "RelativeToolTip": "Student Score Prediction\\Model\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T05:43:16.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20251115073423_inital.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Migrations\\20251115073423_inital.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Migrations\\20251115073423_inital.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Migrations\\20251115073423_inital.cs",
+              "RelativeToolTip": "Student Score Prediction\\Migrations\\20251115073423_inital.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:34:24.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\appsettings.json",
+              "RelativeDocumentMoniker": "Student Score Prediction\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\appsettings.json",
+              "RelativeToolTip": "Student Score Prediction\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T11:10:33.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251115071357_inital.cs",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Migrations\\20251115071357_inital.cs",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Migrations\\20251115071357_inital.cs",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Migrations\\20251115071357_inital.cs",
+              "RelativeToolTip": "Student Score Prediction\\Migrations\\20251115071357_inital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T07:13:58.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Student Score Prediction",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Student Score Prediction.csproj",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Student Score Prediction.csproj",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Student Score Prediction.csproj",
+              "RelativeToolTip": "Student Score Prediction\\Student Score Prediction.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-15T07:06:26.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.html",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\wwwroot\\Index.html",
+              "RelativeDocumentMoniker": "Student Score Prediction\\wwwroot\\Index.html",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\wwwroot\\Index.html",
+              "RelativeToolTip": "Student Score Prediction\\wwwroot\\Index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-14T04:12:07.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Student Score Prediction.http",
+              "DocumentMoniker": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Student Score Prediction.http",
+              "RelativeDocumentMoniker": "Student Score Prediction\\Student Score Prediction.http",
+              "ToolTip": "C:\\Users\\Nimap\\Desktop\\AIProject\\Student Score Prediction\\Student Score Prediction\\Student Score Prediction.http",
+              "RelativeToolTip": "Student Score Prediction\\Student Score Prediction.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-14T04:10:31.92Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

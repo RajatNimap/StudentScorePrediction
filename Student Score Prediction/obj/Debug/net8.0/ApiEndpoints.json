@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "StudentController",
+    "Method": "Predict",
+    "RelativePath": "api/student/predict",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "input",
+        "Type": "Student_Score_Prediction.Model.StudentPredictionInput",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StudentController",
+    "Method": "Train",
+    "RelativePath": "api/student/train",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
